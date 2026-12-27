@@ -1,2 +1,5 @@
-# Multi-Agent-architecture-system
-Market Research &amp; Use Case Generation Agent-Multi-Agent architecture system that generates relevant AI and Generative AI (GenAI) use cases for a given Company or Industry.
+# Market research agents
+
+The idea was to start with a company name and industry, research the market, suggest AI use cases and find resources for implementing them.
+
+This repository is the outline. The [Streamlit implementation](https://github.com/itsbsiddharth/aiusecasegenerator) includes the code and sample reports.
